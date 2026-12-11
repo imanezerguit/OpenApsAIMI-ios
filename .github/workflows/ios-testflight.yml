@@ -192,7 +192,7 @@ jobs:
       - name: Provide the team id
         env:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-        run: echo "DEVELOPMENT_TEAM = $APPLE_TEAM_ID" > ios/app/Signing.local.xcconfig
+        run: echo "DEVELOPMENT_TEAM = $APPLE_TEAM_ID" > ios/app/Signing.local.xcconfig  && echo "AAPS_BUNDLE_ID = com.imanezerguit.aaps" >> ios/app/Signing.local.xcconfig
 
       - name: Write the App Store Connect API key
         env:
