@@ -63,8 +63,6 @@ jobs:
         include:
           - scheme: AAPS
             bundle: app.aaps.client
-          - scheme: AAPS2
-            bundle: app.aaps.client2
 
     # Holds the four secrets. Give it required reviewers and restrict it to the `ios` branch: in a
     # public repository that approval is the thing standing between a workflow edit and the signing
