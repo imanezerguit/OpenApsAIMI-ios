@@ -189,7 +189,7 @@ jobs:
       # number is minutes since a fixed epoch: App Store Connect rejects a build number that is not
       # higher than the last one uploaded for the same marketing version.
       - name: Generate the version numbers
-        run: ./gradlew --console=plain --no-daemon :ios:shell:generateIosVersionXcconfig
+        run: env -u CI ./gradlew --console=plain --no-daemon :ios:shell:generateIosVersionXcconfig
 
       - name: Provide the team id
         env:
