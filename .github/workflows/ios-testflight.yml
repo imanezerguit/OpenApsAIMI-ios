@@ -82,6 +82,8 @@ jobs:
           # The About dialog's build stamp comes from `git describe`; a depth 1 clone has no tags to
           # describe against.
           fetch-depth: 0
+          repository: MTR93600/OpenApsAIMI
+          ref: dev_OAPSAIMI
 
       # First, before the tests and the Kotlin/Native build, because everything after this needs the
       # credentials and none of it says so. The first run of this workflow spent 114 minutes building
