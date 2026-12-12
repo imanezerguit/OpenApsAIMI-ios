@@ -166,8 +166,8 @@ jobs:
       # that untested to testers is worse than shipping it untested to a simulator.
       - name: Test the iOS shell
        if: false
-       run: 
-          set -o pipefail
+       run:
+        set -o pipefail
           ./gradlew --console=plain --no-daemon \
             :ios:shell:iosSimulatorArm64Test :implementation:iosSimulatorArm64Test | tee ios-test.log
 
