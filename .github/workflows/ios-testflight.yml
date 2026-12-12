@@ -167,7 +167,7 @@ jobs:
       - name: Test the iOS shell
        if: false
        run:
-        set -o pipefail
+          set -o pipefail
           ./gradlew --console=plain --no-daemon \
             :ios:shell:iosSimulatorArm64Test :implementation:iosSimulatorArm64Test | tee ios-test.log
 
